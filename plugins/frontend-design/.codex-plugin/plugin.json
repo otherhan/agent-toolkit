@@ -1,6 +1,6 @@
 {
   "name": "frontend-design",
-  "version": "0.1.2+upstream.e4bb5d9",
+  "version": "0.1.2+upstream.c82f95b",
   "description": "Anthropic's frontend design skill, vendored and version-locked for Codex.",
   "author": {
     "name": "Anthropic",
